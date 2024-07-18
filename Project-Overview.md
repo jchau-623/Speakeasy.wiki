@@ -26,15 +26,17 @@ The primary purpose of the app is to bridge cultural and language gaps by provid
 > Provides accurate translations of idioms and slang across multiple languages, including contextual usage, example sentences, and cultural notes.
 
 ### Interactive Suggestion Box:
-> Real-Time Suggestions: As users type in a slang term or idiom, the app provides real-time suggestions to help them quickly find the phrase they’re looking for.
 
-### Autocomplete Functionality: 
+* **Real-Time Suggestions:**
+> As users type in a slang term or idiom, the app provides real-time suggestions to help them quickly find the phrase they’re looking for.
+
+* **Autocomplete Functionality:**
 > Offers autocomplete options that users can select with a single click, streamlining the search process.
 
-### Debounced Input Handling:
+* **Debounced Input Handling:**
 > Minimizes unnecessary server requests by implementing debouncing, ensuring efficient and responsive suggestions.
 
-### Personalized Recommendations: 
+* **Personalized Recommendations:** 
 > Suggests idioms and slang based on user history and preferences, enhancing the user experience.
 
 ### Multilingual Support:
