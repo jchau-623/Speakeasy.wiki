@@ -34,3 +34,11 @@ in the app folder run:
 
 everything should be up and running at this point
 you can check `localhost:8080/docs` - this is the Swagger UI that FastAPI has integrated to test routes like Postman
+
+
+### Other docker commands
+* list of docker images `docker image ls`
+* list of containers `docker ps -a`
+* remove docker image `docker rmi image <image name>`
+* stop docker container `docker stop <container name or id>`
+* remove docker container `docker rm <container name>`
