@@ -35,6 +35,9 @@ in the app folder run:
 everything should be up and running at this point
 you can check `localhost:8080/docs` - this is the Swagger UI that FastAPI has integrated to test routes like Postman
 
+### Enter MongoDB via terminal
+* `docker exec -it mongo-local bash`
+* enter mongo database shell `mongosh`
 
 ### Other docker commands
 * list of images `docker image ls`
