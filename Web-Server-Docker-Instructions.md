@@ -29,7 +29,7 @@ docker container should now be running to use MongoDB
 
 ### Running web server through docker
 
-in the app folder run:
+in the backend folder run:
 `docker compose up --build -d`
 
 everything should be up and running at this point
