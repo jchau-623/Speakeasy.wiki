@@ -10,7 +10,7 @@ Create .env and .env.prod in backend folder
 `DATABASE_URL=mongodb://localhost:27017/speakeasy`
 
 
-### Running web server locally
+### Running web server from project folder
 
 * `pyenv install 3.12`
 * `pyenv local 3.12`
