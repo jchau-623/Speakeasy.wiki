@@ -21,7 +21,7 @@ If running this way you still need a docker container for MongoDB
 Install docker desktop if not already
 
 in the terminal run
-`docker run -d --name mongo-local -p 27017:27017 -e MONGO_INITDB_DATABASE=speakeasy mongo`
+`docker run -d --name mongo-local -p 27017:27017 mongo`
 
 docker container should now be running to use MongoDB
 
